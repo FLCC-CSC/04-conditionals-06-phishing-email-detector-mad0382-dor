@@ -1,8 +1,9 @@
 # FILE NAME - phishing_email_detector.py
 
-# NAME: 
-# DATE: 
-# BRIEF DESCRIPTION:  
+# NAME: Melvin  Dorta
+# DATE: March 18th 2026
+# BRIEF DESCRIPTION:  This program asks the user for an email subject line
+
 
 
 
@@ -14,7 +15,29 @@
 
 
 ########## ENTER YER CODE BELOW THIS LINE ##########
+# list of common phishing keywords
+phishing_keywords = ["urgent", "win", "free", "click", "password", "verify", "account"]
 
+# get user input
+subject = input("Enter the email subject line: ")
+
+# check for phishing indicators
+found = False
+for word in phishing_keywords:
+    if word.lower() in subject.lower():
+        found = True
+        break
+
+# output results
+print("\nSECURITY ASSESSMENT:")
+
+if found:
+    print("Warning: Possible phishing attempt detected.")
+else:
+    print("No phishing indicators detected.")
+
+print("------------------------")
+print(f'Analyzed subject: "{subject}"')
 
 
 
